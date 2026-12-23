@@ -38,7 +38,7 @@ import pandas as pd
 from sqlalchemy import create_engine
 
 db_connection_str = 'mysql+pymysql://root:비번@localhost:3306/test'
-# db_connection_str = 'mysql+pymysql://multi:Campus123!@localhost/sql_analyze'
+# db_connection_str = 'mysql+pymysql://multi:비번@localhost/sql_analyze'
 db_connection = create_engine(db_connection_str)
 
 pop_table = pd.read_sql("SELECT * FROM TB_PBTRNSP_DATA", con=db_connection)
