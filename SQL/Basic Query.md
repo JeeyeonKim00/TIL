@@ -131,7 +131,7 @@ WHERE user_id =5;
 ```sql
 use test;
 **INSERT INTO** user1(user_id, name, email, age, rdate)
-**VALUES**(1, 'JYKim', 'brownpuka94@naver.com', 30, '2023-05-25');
+**VALUES**(1, 'JYKim', 'user1@example.com', 30, '2023-05-25');
 
 **INSERT INTO** user1(user_id, name, email, age, rdate)
 **VALUES** (2, 'park', 'mhso@gmail.com', 34, '2021-11-13'),
